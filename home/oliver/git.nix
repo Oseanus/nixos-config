@@ -10,10 +10,9 @@
     # CHANGE THESE
     ##################################################
 
-    userName = "Oliver Ellis";
-    userEmail = "ellis.oliver@gmail.com";
-
-    extraConfig = {
+    settings = {
+      user.name = "Oliver Ellis";
+      user.email = "ellis.oliver@gmail.com";
       init.defaultBranch = "main";
       pull.rebase = false;
     };
