@@ -23,6 +23,7 @@
 
     firefox
     vivaldi
+    ladybird
 
     ########################################################
     # KDE Applications
