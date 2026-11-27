@@ -40,6 +40,7 @@
     
     vscode
     jetbrains.clion
+    zed-editor
 
     ########################################################
     # Utilities
