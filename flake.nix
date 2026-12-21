@@ -19,24 +19,44 @@
     ...
     }:
     {
-      nixosConfigurations.desktop =
-        nixpkgs.lib.nixosSystem {
-          system = "x86_64-linux";
+      nixosConfigurations = {
+        desktop =
+          nixpkgs.lib.nixosSystem {
+            system = "x86_64-linux";
 
-          modules = [
-            ./hosts/desktop/configuration.nix
+            modules = [
+              ./hosts/desktop/configuration.nix
 
+              home-manager.nixosModules.home-manager
 
-            home-manager.nixosModules.home-manager
+              {
+                home-manager.useGlobalPkgs = true;
+                home-manager.useUserPackages = true;
 
-            {
-              home-manager.useGlobalPkgs = true;
-              home-manager.useUserPackages = true;
+                home-manager.users.oliver =
+                  import ./home/oliver/home.nix;
+              }
+            ];
+          };
 
-              home-manager.users.oliver =
-                import ./home/oliver/home.nix;
-            }
-          ];
-        };
+        laptop =
+          nixpkgs.lib.nixosSystem {
+            system = "x86_64-linux";
+
+            modules = [
+              ./hosts/laptop/configuration.nix
+
+              home-manager.nixosModules.home-manager
+
+              {
+                home-manager.useGlobalPkgs = true;
+                home-manager.useUserPackages = true;
+
+                home-manager.users.oliver =
+                  import ./home/oliver/home.nix;
+              }
+            ];
+          };
+      };
     };
 }
