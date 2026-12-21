@@ -39,8 +39,9 @@
     ##########################################################
     
     vscode
-    jetbrains.clion
+    #jetbrains.clion
     zed-editor
+    mistral-vibe
 
     ########################################################
     # Utilities
@@ -58,6 +59,8 @@
     xrandr
     kdePackages.kdeconnect-kde
     vivaldi-ffmpeg-codecs
+    appimage-run
+    zellij
 
     ########################################################
     # Applications
@@ -67,6 +70,7 @@
     libreoffice
     thunderbird
     lmstudio
+    threema-desktop
     
   ];
 
