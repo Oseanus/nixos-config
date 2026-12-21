@@ -7,3 +7,5 @@ result-*
 
 # Ignore NixOS interactive test driver history
 **/.nixos-test-history
+# Must be copied from the installation
+hardware-configuration.nix
