@@ -21,6 +21,7 @@
       ll = "eza -lah --icons";
       cat = "bat";
       gs = "git status";
+      zed = "zeditor";
       nix-dir = "cd ~/Dokumente/Projects/nixos-config";
       rebuild = "sudo nixos-rebuild switch --flake .#desktop";
     };
