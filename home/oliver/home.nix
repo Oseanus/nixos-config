@@ -9,6 +9,7 @@
     ./terminal.nix
     ./shell.nix
     ./git.nix
+    ./zellij.nix
   ];
 
   ##################################################
